@@ -20,7 +20,7 @@
 @font-face{font-family:"Barlow C";src:url(assets/fonts/barlow-800.woff2) format("woff2");font-weight:800;font-display:swap}
 @font-face{font-family:"Barlow C";src:url(assets/fonts/barlow-600.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"Archivo";src:url(assets/fonts/archivo.woff2) format("woff2");font-weight:400 800;font-display:swap}
-:root{--ink:#151617;--ink2:#1e2022;--ink3:#2a2c2f;--paper:#ece8e1;--paper2:#e1dcd3;--line:#cbc4b8;--text:#25272a;--muted:#5f5f5b;--slab:#cdc7bd;--mark:#ff5b1f;--mark-d:#c7400b;--d:"Barlow C",Impact,"Arial Narrow",sans-serif}
+:root{--ink:#151617;--ink2:#1e2022;--ink3:#2a2c2f;--paper:#ece8e1;--paper2:#e1dcd3;--line:#cbc4b8;--text:#25272a;--muted:#5f5f5b;--slab:#cdc7bd;--mark:#ff5b1f;--mark-d:#a3360a;--d:"Barlow C",Impact,"Arial Narrow",sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;overflow-x:clip;font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
@@ -80,7 +80,7 @@ h1 em{font-style:normal;color:var(--mark)}
 .step{position:absolute;top:0;right:0;width:100%;opacity:0;transform:translateY(18px);transition:opacity .45s,transform .45s}
 .step.on{opacity:1;transform:none}
 .step .n{font-family:var(--d);font-weight:800;font-size:16px;letter-spacing:.2em;color:var(--mark)}
-.step h3{font-size:clamp(40px,4.6vw,64px);margin:6px 0 12px}
+.step h2{color:#fff;font-size:clamp(40px,4.6vw,64px);margin:6px 0 12px}
 .step p{color:#cfccc5;font-size:17px}
 .rail{position:absolute;left:0;right:0;bottom:22px;z-index:3}
 .rail .wrap{display:flex;align-items:center;gap:18px;font-family:var(--d);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:#8d8a84}
@@ -188,7 +188,7 @@ section{padding:clamp(80px,11vw,140px) 0}
 .timeline span{font-size:16px}
 .reviews{margin-top:40px;display:grid;gap:14px}
 .rev{background:#fff;padding:22px 24px}
-.rev .st{color:#d98a00;letter-spacing:2px;font-size:15px}
+.rev .st{color:#9a5c00;letter-spacing:2px;font-size:15px}
 .rev p{margin:8px 0 8px;font-size:16.5px}
 .rev small{color:var(--muted);font-weight:600}
 @media(max-width:900px){.story .wrap{grid-template-columns:1fr}}
@@ -227,7 +227,7 @@ input,select,textarea{font:inherit;font-size:16px;color:#fff;background:var(--in
 input:focus,select:focus,textarea:focus{border-color:var(--mark);outline:none}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 form .btn{justify-content:center;margin-top:6px}
-form small{color:#8d8a84}
+form small{color:#a9a69f}
 @media(max-width:900px){.contact .wrap{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
 footer{background:#0e0f10;color:#8d8a84;font-size:14px;padding:34px 0 100px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between}
@@ -314,10 +314,10 @@ footer a{color:#bdbab3}
           </div>
         </div>
         <div class="steps" id="steps">
-          <div class="step" data-i="0"><span class="n">01 / Drill</span><h3>Holes where they count</h3><p>We drill 1&frac12;-inch holes through the slab. Where they go decides whether the job holds, so this part doesn't get rushed.</p></div>
-          <div class="step" data-i="1"><span class="n">02 / Pump</span><h3>Road base, under pressure</h3><p>Our BASECRETE mix is sand and gravel, the same kind of road base UDOT puts under the freeways. It fills the voids first and packs tight. The gravel is what keeps it from washing out.</p></div>
-          <div class="step" data-i="2"><span class="n">03 / Lift</span><h3>The slab comes up</h3><p>Once the voids are full, the pressure lifts the slab back to grade. Heavy porches and thick pads weighing thousands of pounds are a big part of our work.</p></div>
-          <div class="step" data-i="3"><span class="n">04 / Patch</span><h3>Patched to match</h3><p>We mix the patch to the color of your concrete. A few years on, most people can't find the holes.</p></div>
+          <div class="step" data-i="0"><span class="n">01 / Drill</span><h2>Holes where they count</h2><p>We drill 1&frac12;-inch holes through the slab. Where they go decides whether the job holds, so this part doesn't get rushed.</p></div>
+          <div class="step" data-i="1"><span class="n">02 / Pump</span><h2>Road base, under pressure</h2><p>Our BASECRETE mix is sand and gravel, the same kind of road base UDOT puts under the freeways. It fills the voids first and packs tight. The gravel is what keeps it from washing out.</p></div>
+          <div class="step" data-i="2"><span class="n">03 / Lift</span><h2>The slab comes up</h2><p>Once the voids are full, the pressure lifts the slab back to grade. Heavy porches and thick pads weighing thousands of pounds are a big part of our work.</p></div>
+          <div class="step" data-i="3"><span class="n">04 / Patch</span><h2>Patched to match</h2><p>We mix the patch to the color of your concrete. A few years on, most people can't find the holes.</p></div>
         </div>
       </div>
     </div>
